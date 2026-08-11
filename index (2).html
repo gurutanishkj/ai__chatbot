@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chatbox</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-app">
+    <header class="chat-header">
+      <div class="header-left">
+        <span class="bot-avatar">💬</span>
+        <div>
+          <h1>Chatbox</h1>
+          <span class="status" id="botStatus">Online</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="chat-window" id="msgBox">
+      <div class="message bot">
+        <div class="bubble">Hey! Type something below and hit send.</div>
+      </div>
+    </main>
+
+    <form class="chat-input" id="sendForm">
+      <input type="text" id="txtInput" placeholder="Type a message..." autocomplete="off" required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
